@@ -1,0 +1,213 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dam6m\\source\\repos\\Assignment_2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{06C613F7-729C-4561-9ACE-0538B30416B4}|Assignment_2\\Assignment_2.csproj|c:\\users\\dam6m\\source\\repos\\assignment_2\\assignment_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06C613F7-729C-4561-9ACE-0538B30416B4}|Assignment_2\\Assignment_2.csproj|solutionrelative:assignment_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06C613F7-729C-4561-9ACE-0538B30416B4}|Assignment_2\\Assignment_2.csproj|C:\\Users\\dam6m\\source\\repos\\Assignment_2\\assignment_2\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{06C613F7-729C-4561-9ACE-0538B30416B4}|Assignment_2\\Assignment_2.csproj|solutionrelative:assignment_2\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06C613F7-729C-4561-9ACE-0538B30416B4}|Assignment_2\\Assignment_2.csproj|C:\\Users\\dam6m\\source\\repos\\Assignment_2\\assignment_2\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{06C613F7-729C-4561-9ACE-0538B30416B4}|Assignment_2\\Assignment_2.csproj|solutionrelative:assignment_2\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06C613F7-729C-4561-9ACE-0538B30416B4}|Assignment_2\\Assignment_2.csproj|C:\\Users\\dam6m\\source\\repos\\Assignment_2\\assignment_2\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{06C613F7-729C-4561-9ACE-0538B30416B4}|Assignment_2\\Assignment_2.csproj|solutionrelative:assignment_2\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06C613F7-729C-4561-9ACE-0538B30416B4}|Assignment_2\\Assignment_2.csproj|C:\\Users\\dam6m\\source\\repos\\Assignment_2\\assignment_2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{06C613F7-729C-4561-9ACE-0538B30416B4}|Assignment_2\\Assignment_2.csproj|solutionrelative:assignment_2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06C613F7-729C-4561-9ACE-0538B30416B4}|Assignment_2\\Assignment_2.csproj|C:\\Users\\dam6m\\source\\repos\\Assignment_2\\assignment_2\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06C613F7-729C-4561-9ACE-0538B30416B4}|Assignment_2\\Assignment_2.csproj|solutionrelative:assignment_2\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06C613F7-729C-4561-9ACE-0538B30416B4}|Assignment_2\\Assignment_2.csproj|C:\\Users\\dam6m\\source\\repos\\Assignment_2\\assignment_2\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06C613F7-729C-4561-9ACE-0538B30416B4}|Assignment_2\\Assignment_2.csproj|solutionrelative:assignment_2\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06C613F7-729C-4561-9ACE-0538B30416B4}|Assignment_2\\Assignment_2.csproj|C:\\Users\\dam6m\\source\\repos\\Assignment_2\\assignment_2\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06C613F7-729C-4561-9ACE-0538B30416B4}|Assignment_2\\Assignment_2.csproj|solutionrelative:assignment_2\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06C613F7-729C-4561-9ACE-0538B30416B4}|Assignment_2\\Assignment_2.csproj|C:\\Users\\dam6m\\source\\repos\\Assignment_2\\assignment_2\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06C613F7-729C-4561-9ACE-0538B30416B4}|Assignment_2\\Assignment_2.csproj|solutionrelative:assignment_2\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06C613F7-729C-4561-9ACE-0538B30416B4}|Assignment_2\\Assignment_2.csproj|C:\\Users\\dam6m\\source\\repos\\Assignment_2\\assignment_2\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06C613F7-729C-4561-9ACE-0538B30416B4}|Assignment_2\\Assignment_2.csproj|solutionrelative:assignment_2\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06C613F7-729C-4561-9ACE-0538B30416B4}|Assignment_2\\Assignment_2.csproj|C:\\Users\\dam6m\\source\\repos\\Assignment_2\\assignment_2\\form2.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06C613F7-729C-4561-9ACE-0538B30416B4}|Assignment_2\\Assignment_2.csproj|solutionrelative:assignment_2\\form2.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06C613F7-729C-4561-9ACE-0538B30416B4}|Assignment_2\\Assignment_2.csproj|C:\\Users\\dam6m\\source\\repos\\Assignment_2\\assignment_2\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06C613F7-729C-4561-9ACE-0538B30416B4}|Assignment_2\\Assignment_2.csproj|solutionrelative:assignment_2\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form2.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\dam6m\\source\\repos\\Assignment_2\\Assignment_2\\Form2.cs",
+              "RelativeDocumentMoniker": "Assignment_2\\Form2.cs",
+              "ToolTip": "C:\\Users\\dam6m\\source\\repos\\Assignment_2\\Assignment_2\\Form2.cs [Design]*",
+              "RelativeToolTip": "Assignment_2\\Form2.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T22:27:11.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dam6m\\source\\repos\\Assignment_2\\Assignment_2\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment_2\\Program.cs",
+              "ToolTip": "C:\\Users\\dam6m\\source\\repos\\Assignment_2\\Assignment_2\\Program.cs",
+              "RelativeToolTip": "Assignment_2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T00:29:22.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form3.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\dam6m\\source\\repos\\Assignment_2\\Assignment_2\\Form3.cs",
+              "RelativeDocumentMoniker": "Assignment_2\\Form3.cs",
+              "ToolTip": "C:\\Users\\dam6m\\source\\repos\\Assignment_2\\Assignment_2\\Form3.cs [Design]",
+              "RelativeToolTip": "Assignment_2\\Form3.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T22:46:59.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form4.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\dam6m\\source\\repos\\Assignment_2\\Assignment_2\\Form4.cs",
+              "RelativeDocumentMoniker": "Assignment_2\\Form4.cs",
+              "ToolTip": "C:\\Users\\dam6m\\source\\repos\\Assignment_2\\Assignment_2\\Form4.cs [Design]",
+              "RelativeToolTip": "Assignment_2\\Form4.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T23:27:36.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\dam6m\\source\\repos\\Assignment_2\\Assignment_2\\Form1.cs",
+              "RelativeDocumentMoniker": "Assignment_2\\Form1.cs",
+              "ToolTip": "C:\\Users\\dam6m\\source\\repos\\Assignment_2\\Assignment_2\\Form1.cs [Design]",
+              "RelativeToolTip": "Assignment_2\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T00:24:00.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BankAccount.cs",
+              "DocumentMoniker": "C:\\Users\\dam6m\\source\\repos\\Assignment_2\\Assignment_2\\BankAccount.cs",
+              "RelativeDocumentMoniker": "Assignment_2\\BankAccount.cs",
+              "ToolTip": "C:\\Users\\dam6m\\source\\repos\\Assignment_2\\Assignment_2\\BankAccount.cs",
+              "RelativeToolTip": "Assignment_2\\BankAccount.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAkwCwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T23:26:37.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form4.cs",
+              "DocumentMoniker": "C:\\Users\\dam6m\\source\\repos\\Assignment_2\\Assignment_2\\Form4.cs",
+              "RelativeDocumentMoniker": "Assignment_2\\Form4.cs",
+              "ToolTip": "C:\\Users\\dam6m\\source\\repos\\Assignment_2\\Assignment_2\\Form4.cs",
+              "RelativeToolTip": "Assignment_2\\Form4.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAIwBcAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T23:53:08.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\dam6m\\source\\repos\\Assignment_2\\Assignment_2\\Student.cs",
+              "RelativeDocumentMoniker": "Assignment_2\\Student.cs",
+              "ToolTip": "C:\\Users\\dam6m\\source\\repos\\Assignment_2\\Assignment_2\\Student.cs",
+              "RelativeToolTip": "Assignment_2\\Student.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAkwCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T22:45:24.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form3.cs",
+              "DocumentMoniker": "C:\\Users\\dam6m\\source\\repos\\Assignment_2\\Assignment_2\\Form3.cs",
+              "RelativeDocumentMoniker": "Assignment_2\\Form3.cs",
+              "ToolTip": "C:\\Users\\dam6m\\source\\repos\\Assignment_2\\Assignment_2\\Form3.cs",
+              "RelativeToolTip": "Assignment_2\\Form3.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAowEYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T22:52:40.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form2.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\dam6m\\source\\repos\\Assignment_2\\Assignment_2\\Form2.Designer.cs",
+              "RelativeDocumentMoniker": "Assignment_2\\Form2.Designer.cs",
+              "ToolTip": "C:\\Users\\dam6m\\source\\repos\\Assignment_2\\Assignment_2\\Form2.Designer.cs*",
+              "RelativeToolTip": "Assignment_2\\Form2.Designer.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T22:15:27.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\dam6m\\source\\repos\\Assignment_2\\Assignment_2\\Product.cs",
+              "RelativeDocumentMoniker": "Assignment_2\\Product.cs",
+              "ToolTip": "C:\\Users\\dam6m\\source\\repos\\Assignment_2\\Assignment_2\\Product.cs",
+              "RelativeToolTip": "Assignment_2\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T22:03:40.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\dam6m\\source\\repos\\Assignment_2\\Assignment_2\\Form2.cs",
+              "RelativeDocumentMoniker": "Assignment_2\\Form2.cs",
+              "ToolTip": "C:\\Users\\dam6m\\source\\repos\\Assignment_2\\Assignment_2\\Form2.cs*",
+              "RelativeToolTip": "Assignment_2\\Form2.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T20:57:41.962Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

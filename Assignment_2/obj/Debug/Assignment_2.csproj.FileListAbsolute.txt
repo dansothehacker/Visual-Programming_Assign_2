@@ -1,0 +1,13 @@
+C:\Users\dam6m\source\repos\Assignment_2\Assignment_2\bin\Debug\Assignment_2.exe.config
+C:\Users\dam6m\source\repos\Assignment_2\Assignment_2\bin\Debug\Assignment_2.exe
+C:\Users\dam6m\source\repos\Assignment_2\Assignment_2\bin\Debug\Assignment_2.pdb
+C:\Users\dam6m\source\repos\Assignment_2\Assignment_2\obj\Debug\Assignment_2.csproj.AssemblyReference.cache
+C:\Users\dam6m\source\repos\Assignment_2\Assignment_2\obj\Debug\Assignment_2.Form1.resources
+C:\Users\dam6m\source\repos\Assignment_2\Assignment_2\obj\Debug\Assignment_2.Form2.resources
+C:\Users\dam6m\source\repos\Assignment_2\Assignment_2\obj\Debug\Assignment_2.Form3.resources
+C:\Users\dam6m\source\repos\Assignment_2\Assignment_2\obj\Debug\Assignment_2.Form4.resources
+C:\Users\dam6m\source\repos\Assignment_2\Assignment_2\obj\Debug\Assignment_2.Properties.Resources.resources
+C:\Users\dam6m\source\repos\Assignment_2\Assignment_2\obj\Debug\Assignment_2.csproj.GenerateResource.cache
+C:\Users\dam6m\source\repos\Assignment_2\Assignment_2\obj\Debug\Assignment_2.csproj.CoreCompileInputs.cache
+C:\Users\dam6m\source\repos\Assignment_2\Assignment_2\obj\Debug\Assignment_2.exe
+C:\Users\dam6m\source\repos\Assignment_2\Assignment_2\obj\Debug\Assignment_2.pdb
